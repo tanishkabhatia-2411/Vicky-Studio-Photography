@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vicky Studio Photography | Capturing Emotions From Every Angle</title>
+    <meta name="description" content="Premium luxury wedding photography and drone cinematography by Vicky Studio. Cinematic storytelling and high-quality editing.">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="favicon.png">
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div id="loader">
+        <div class="loader-content">
+            <h1 class="loader-logo">VICKY STUDIO</h1>
+            <p>Developing Masterpieces...</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <a href="#" class="logo">VICKY STUDIO</a>
+        <ul class="nav-links">
+            <li><a href="#hero" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#booking">Book Now</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="javascript:void(0)" id="loginBtn">Login</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <h1>Vicky Studio Photography</h1>
+            <p>Wedding Photography | Candid | Cinematic</p>
+            <div class="cta-group">
+                <a href="#booking" class="btn btn-primary">Book Now</a>
+                <a href="#portfolio" class="btn btn-outline">View Portfolio</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="section-header reveal">
+            <h2>Our Story</h2>
+            <p>Excellence in Cinematic Storytelling</p>
+        </div>
+        <div class="about-container reveal">
+            <div class="about-text">
+                <p>Welcome to <strong>Vicky Studio Photography</strong>, where we blend art with technology to capture your most precious moments. Specializing in luxury wedding photography and high-end cinematography, we bring a cinematic look to every frame.</p>
+                <p>Our expertise in <strong>Drone Cinematography</strong> and <strong>Gimbal Stabilized Shoots</strong> ensures that we capture emotions from angles you never thought possible. From candid laughter to majestic aerial views, our high-quality editing transforms your events into cinematic masterpieces.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <div class="section-header reveal">
+            <h2>Premium Services</h2>
+            <p>Tailored photography packages for your special occasions</p>
+        </div>
+        <div class="services-grid reveal">
+            <!-- Wedding -->
+            <div class="service-card">
+                <i class="fas fa-heart service-icon"></i>
+                <h3>Wedding Photography</h3>
+                <p>Comprehensive coverage of your big day with cinematic style.</p>
+                <span class="service-price">₹125,000</span>
+                <p class="service-meta">Full Day | Unlimited Photos</p>
+                <a href="#booking" class="btn btn-outline btn-sm">Book Service</a>
+            </div>
+            <!-- Pre-Wedding -->
+            <div class="service-card">
+                <i class="fas fa-camera-retro service-icon"></i>
+                <h3>Pre-Wedding Shoot</h3>
+                <p>Romantic storytelling in scenic locations.</p>
+                <span class="service-price">₹60,000</span>
+                <p class="service-meta">6 Hours | 2 Locations</p>
+                <a href="#booking" class="btn btn-outline btn-sm">Book Service</a>
+            </div>
+            <!-- Pre-Birthday -->
+            <div class="service-card">
+                <i class="fas fa-birthday-cake service-icon"></i>
+                <h3>Pre-Birthday Shoot</h3>
+                <p>Capturing the joy before the celebration begins.</p>
+                <span class="service-price">₹30,000</span>
+                <p class="service-meta">4 Hours | Studio/Outdoor</p>
+                <a href="#booking" class="btn btn-outline btn-sm">Book Service</a>
+            </div>
+            <!-- Drone -->
+            <div class="service-card">
+                <i class="fas fa-paper-plane service-icon"></i>
+                <h3>Drone Shoots</h3>
+                <p>Breathtaking aerial cinematography for events.</p>
+                <span class="service-price">₹25,000</span>
+                <p class="service-meta">Per Session | 4K Quality</p>
+                <a href="#booking" class="btn btn-outline btn-sm">Book Service</a>
+            </div>
+            <!-- Gimbal -->
+            <div class="service-card">
+                <i class="fas fa-video service-icon"></i>
+                <h3>Gimbal Cinematic Videos</h3>
+                <p>Ultra-smooth cinematic movement and storytelling.</p>
+                <span class="service-price">₹30,000</span>
+                <p class="service-meta">Stabilized | Color Graded</p>
+                <a href="#booking" class="btn btn-outline btn-sm">Book Service</a>
+            </div>
+            <!-- Passport -->
+            <div class="service-card">
+                <i class="fas fa-id-card service-icon"></i>
+                <h3>Passport Photos</h3>
+                <p>Professional studio-quality identification photos.</p>
+                <span class="service-price">₹80</span>
+                <p class="service-meta">Instant | 8 Copies</p>
+                <a href="#passport-booking" class="btn btn-outline btn-sm">Book Service</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio">
+        <div class="section-header reveal">
+            <h2>Portfolio</h2>
+            <p>A glimpse into our visual narratives</p>
+        </div>
+        <div class="gallery-filters reveal">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="wedding">Weddings</button>
+            <button class="filter-btn" data-filter="pre-wedding">Pre-Wedding</button>
+            <button class="filter-btn" data-filter="birthday">Birthday</button>
+            <button class="filter-btn" data-filter="drone">Drone Shots</button>
+        </div>
+        <div class="gallery-grid reveal">
+
+            <div class="gallery-item wedding" data-category="wedding">
+                <img src="assets/images/wedding_2.png" alt="Intimacy Wedding Shot" loading="lazy">
+                <div class="gallery-overlay">
+                    <span>Wedding | Intimacy</span>
+                </div>
+            </div>
+
+            <div class="gallery-item pre-wedding" data-category="pre-wedding">
+                <img src="assets/images/pre_wedding_2.png" alt="Pre-Wedding Smoke Shot" loading="lazy">
+                <div class="gallery-overlay">
+                    <span>Pre-Wedding | Cinematic Smoke</span>
+                </div>
+            </div>
+
+            <div class="gallery-item drone" data-category="drone">
+                <img src="assets/images/drone_2.png" alt="Riverbank Drone Shot" loading="lazy">
+                <div class="gallery-overlay">
+                    <span>Drone | Riverbank View</span>
+                </div>
+            </div>
+
+            <div class="gallery-item birthday" data-category="birthday">
+                <img src="assets/images/birthday_new.png" alt="Pre-Birthday Portrait" loading="lazy">
+                <div class="gallery-overlay">
+                    <span>Pre-Birthday | Little Boss</span>
+                </div>
+            </div>
+            <!-- Add more placeholders if needed, but we'll use these main ones -->
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section id="stats">
+        <div class="stats-container reveal">
+            <div class="stat-item">
+                <span class="stat-number" data-target="150">0</span>
+                <span class="stat-label">Weddings Covered</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" data-target="500">0</span>
+                <span class="stat-label">Happy Clients</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" data-target="80">0</span>
+                <span class="stat-label">Drone Projects</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" data-target="10">0</span>
+                <span class="stat-label">Years Experience</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking">
+        <div class="section-header reveal">
+            <h2>Book Your Shoot</h2>
+            <p>Secure your date with Vicky Studio</p>
+        </div>
+        <div class="booking-wrapper reveal">
+            <form id="bookingForm">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" id="bookingName" placeholder="John Doe" required>
+                </div>
+                <div class="form-group" style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                    <div>
+                        <label>Phone Number</label>
+                        <input type="tel" id="bookingPhone" placeholder="+91 98765 43210" required>
+                    </div>
+                    <div>
+                        <label>Email Address</label>
+                        <input type="email" id="bookingEmail" placeholder="john@example.com" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Select Service</label>
+                    <select id="bookingService" required>
+                        <option value="">Choose a service...</option>
+                        <option value="Wedding Shoot">Wedding Shoot - ₹1,25,000</option>
+                        <option value="Pre-Wedding Shoot">Pre-Wedding Shoot - ₹60,000</option>
+                        <option value="Pre-Birthday Shoot">Pre-Birthday Shoot - ₹30,000</option>
+                        <option value="Drone Shoot">Drone Shoot - ₹25,000</option>
+                        <option value="Gimbal Cinematic Video">Gimbal Cinematic Video - ₹30,000</option>
+                    </select>
+                </div>
+                <div class="form-group" style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                    <div>
+                        <label>Event Date</label>
+                        <input type="date" id="bookingDate" required>
+                    </div>
+                    <div>
+                        <label>Location</label>
+                        <input type="text" id="bookingLocation" placeholder="Event City/Venue" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Additional Notes</label>
+                    <textarea id="bookingNotes" rows="4" placeholder="Tell us more about your vision..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Booking Request</button>
+            </form>
+        </div>
+
+        <!-- Passport Photo Specialized Section -->
+        <div id="passport-booking" class="booking-wrapper reveal passport-card" style="margin-top: 60px;">
+            <h3 style="margin-bottom: 1.5rem; text-align: center; color: var(--primary-color);">Instant Passport Photo Booking</h3>
+            <div class="form-group" style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                <div>
+                    <label>Number of Copies</label>
+                    <input type="number" id="passportCopies" value="8" min="8" step="8">
+                </div>
+                <div style="display: flex; align-items: center; gap: 10px; margin-top: 25px;">
+                    <input type="checkbox" id="urgentDelivery" style="width: 20px; height: 20px;">
+                    <label style="margin-bottom: 0;">Urgent Delivery (+ ₹50)</label>
+                </div>
+            </div>
+            <div style="text-align: center; margin: 2rem 0;">
+                <p style="font-size: 1.2rem;">Estimated Price: <strong id="passportPrice" style="color: var(--primary-color);">₹150</strong></p>
+            </div>
+            <button class="btn btn-outline" style="width: 100%;">Book Passport Photos</button>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials">
+        <div class="section-header reveal">
+            <h2>Client Whispers</h2>
+            <p>Real stories from our beloved couples</p>
+        </div>
+        <div class="services-grid reveal">
+            <div class="service-card">
+                <div class="stars" style="color: var(--primary-color); margin-bottom: 10px;">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p>"The drone shots of our wedding were absolutely magical. Vicky Studio really knows how to capture the soul of an event."</p>
+                <h4 style="margin-top: 1.5rem;">— Rahul & Priya</h4>
+            </div>
+            <div class="service-card">
+                <div class="stars" style="color: var(--primary-color); margin-bottom: 10px;">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p>"Smooth cinematography and professional behavior. Our pre-wedding shoot felt like a movie production!"</p>
+                <h4 style="margin-top: 1.5rem;">— Anjali Sharma</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="section-header reveal">
+            <h2>Get In Touch</h2>
+            <p>Let's discuss your next big event</p>
+        </div>
+        <div class="stats-container reveal" style="background: none; padding: 0;">
+            <div class="footer-col">
+                <h4>Contact Info</h4>
+                <p><i class="fas fa-phone"></i> +91 94168 49142, 143</p>
+                <p><i class="fas fa-envelope"></i> vickystudio77@gmail.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> Railway Road Tohana (125120)</p>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/vickystudiophotography" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.facebook.com/vickystudiotohana/" target="_blank"><i class="fab fa-facebook"></i></a>
+                    <a href="https://www.youtube.com/@vickystudiophotography7780" target="_blank"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-col" style="flex: 2;">
+                <!-- Map Placeholder -->
+                <div style="width: 100%; height: 250px; overflow: hidden; border-radius: 20px; border: 1px solid var(--glass-border);">
+                    <iframe 
+                        width="100%" 
+                        height="100%" 
+                        frameborder="0" 
+                        scrolling="no" 
+                        marginheight="0" 
+                        marginwidth="0" 
+                        src="https://www.openstreetmap.org/export/embed.html?bbox=75.8923196,29.707081,75.9123196,29.727081&amp;layer=mapnik&amp;marker=29.717081,75.9023196" 
+                        style="filter: grayscale(1) invert(1) contrast(1.2);">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3 class="logo">VICKY STUDIO</h3>
+                <p style="margin-top: 1rem; color: var(--text-muted);">Wedding Photography | Candid | Cinematic - Capture your story with the masters.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+        </div>
+        <div style="text-align: center; border-top: 1px solid var(--glass-border); padding-top: 20px; color: var(--text-muted);">
+            <p>&copy; 2026 Vicky Studio Photography. All Rights Reserved.</p>
+            <a href="#" style="color: var(--primary-color); text-decoration: none; display: inline-block; margin-top: 10px;">Back to Top <i class="fas fa-arrow-up"></i></a>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <!-- Login Modal -->
+    <div id="authModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" style="position: absolute; right: 20px; top: 15px; cursor: pointer; font-size: 1.5rem;">&times;</span>
+            <div id="loginFormContainer">
+                <h2 style="color: var(--primary-color); margin-bottom: 2rem; text-align: center;">Login</h2>
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" id="loginEmail" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Password</label>
+                        <div style="position: relative;">
+                            <input type="password" id="loginPassword" required>
+                            <i class="fas fa-eye toggle-password" style="position: absolute; right: 15px; top: 50%; transform: translateY(-50%); cursor: pointer; color: var(--text-muted);"></i>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Sign In</button>
+                    <p style="margin-top: 1rem; text-align: center; font-size: 0.9rem;">New here? <a href="javascript:void(0)" id="showRegister" style="color: var(--primary-color);">Create Account</a></p>
+                </form>
+            </div>
+            <div id="registerFormContainer" style="display: none;">
+                <h2 style="color: var(--primary-color); margin-bottom: 2rem; text-align: center;">Register</h2>
+                <form id="registerForm">
+                    <div class="form-group">
+                        <label>Username</label>
+                        <input type="text" id="regName" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" id="regEmail" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Password</label>
+                        <input type="password" id="regPassword" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Confirm Password</label>
+                        <input type="password" id="regConfirm" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Register Now</button>
+                    <p style="margin-top: 1rem; text-align: center; font-size: 0.9rem;">Already have an account? <a href="javascript:void(0)" id="showLogin" style="color: var(--primary-color);">Login</a></p>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal">
+        <div class="modal-content" style="text-align: center;">
+            <i class="fas fa-check-circle" style="font-size: 4rem; color: var(--primary-color); margin-bottom: 1.5rem;"></i>
+            <h2>Booking Successful!</h2>
+            <p style="margin: 1rem 0;">Our team will contact you within 24 hours to confirm the details.</p>
+            <button class="btn btn-primary close-modal">Great!</button>
+        </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="modal">
+        <div class="modal-content" style="max-width: 90%; background: none; padding: 0; display: flex; justify-content: center;">
+            <img src="" id="lightboxImg" style="max-height: 80vh; border-radius: 10px;">
+            <span class="close-modal" style="position: fixed; right: 30px; top: 30px; color: #fff; font-size: 3rem; cursor: pointer;">&times;</span>
+        </div>
+    </div>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/919416849142" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
